@@ -1,0 +1,67 @@
+/* Polished theme for Chung cu Management */
+:root{
+	--primary: #0d6efd;
+	--accent: #20c997;
+	--brand: var(--primary);
+	--muted: #6b7280;
+	--bg: #f8fafc;
+	--card: #ffffff;
+	--danger: #dc3545;
+	--radius: 10px;
+	--shadow: 0 8px 24px rgba(15,23,42,0.06);
+	--gap: 16px;
+}
+*{box-sizing:border-box}
+body{font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); color:#0f172a; margin:0; -webkit-font-smoothing:antialiased}
+.container{max-width:1100px;margin:0 auto;padding:18px}
+.navbar-brand{font-weight:700}
+.navbar{box-shadow: 0 4px 18px rgba(13, 110, 253, 0.06)}
+.card{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);transition:transform .12s ease, box-shadow .12s ease}
+.card:hover{transform:translateY(-4px)}
+.card-title{margin:0 0 8px 0}
+.card-dashboard{border-left:6px solid var(--brand)}
+.row{display:flex;flex-wrap:wrap;gap:18px}
+.col-12{flex:1 1 100%}
+.col-md-4{flex:1 1 calc(33.333% - 12px)}
+.table{width:100%;border-collapse:collapse;background:transparent}
+table th, table td{padding:12px;border-bottom:1px solid #eef4ff}
+table thead th{background:transparent;color:var(--muted);text-align:left}
+table tbody tr:hover{background:rgba(13,110,253,0.03)}
+.table-striped tbody tr:nth-of-type(odd){background:rgba(0,0,0,0.01)}
+.btn{display:inline-block;padding:8px 12px;border-radius:8px;border:0;background:var(--brand);color:#fff;text-decoration:none}
+.btn-sm{padding:6px 10px;font-size:0.9rem}
+.btn-outline-secondary{background:transparent;border:1px solid rgba(13,110,253,0.12);color:var(--brand)}
+.btn-danger{background:var(--danger);border:none}
+.badge-status{padding:6px 8px;border-radius:999px;font-size:0.8rem}
+.badge-success{background:#d1e7dd;color:#0f5132}
+.badge-warning{background:#fff3cd;color:#856404}
+.badge-danger{background:#f8d7da;color:#842029}
+.form-control, .form-select, textarea{border-radius:8px;box-shadow:none;border:1px solid #e6eef9}
+.form-control:focus, .form-select:focus, textarea:focus{box-shadow:0 4px 18px rgba(13,110,253,0.08);border-color:var(--primary);outline:none}
+.form-label{font-weight:600}
+.muted{color:var(--muted)}
+.site-footer{background:transparent;padding:18px 0;color:#6b7280}
+.main{padding:28px 0}
+.search-input{max-width:340px}
+.icon-muted{color:rgba(15,23,42,0.5)}
+.small-muted{font-size:0.9rem;color:#6b7280}
+@media (max-width:800px){.col-md-4{flex:1 1 100%}.container{padding:12px}}
+
+/* Hero / background accents */
+.site-hero{border-radius:12px;overflow:hidden;margin-bottom:18px;background:linear-gradient(135deg, rgba(13,110,253,0.95) 0%, rgba(32,201,151,0.85) 100%);color:#fff;padding:28px;position:relative}
+.site-hero:before{content:'';position:absolute;right:-80px;top:-40px;width:260px;height:260px;background:radial-gradient(circle at 30% 30%, rgba(255,255,255,0.06), transparent 40%), url('/chungcu-management/assets/img/building-tiles.svg');background-size:cover;opacity:0.12;transform:rotate(12deg)}
+.hero-title{font-size:1.4rem;font-weight:700}
+.hero-sub{opacity:0.95;margin-top:6px}
+
+/* Dashboard stat cards */
+.dashboard-grid{display:flex;gap:16px;flex-wrap:wrap}
+.dashboard-stat{flex:1 1 calc(33.333% - 12px);background:linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));padding:16px;border-radius:10px;color:#fff;position:relative;overflow:hidden}
+.dashboard-stat .stat-icon{font-size:32px;opacity:0.95}
+.dashboard-stat .stat-value{font-size:1.6rem;font-weight:700;margin-top:8px}
+.dashboard-stat .stat-label{opacity:0.9}
+.stat-accent-1{background:linear-gradient(135deg, rgba(13,110,253,0.95), rgba(56,189,248,0.8))}
+.stat-accent-2{background:linear-gradient(135deg, rgba(32,201,151,0.95), rgba(16,185,129,0.8))}
+.stat-accent-3{background:linear-gradient(135deg, rgba(255,193,7,0.95), rgba(255,112,67,0.85))}
+
+@media (max-width:900px){.dashboard-stat{flex:1 1 100%}}
+
